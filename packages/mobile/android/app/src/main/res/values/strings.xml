@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TeenGuardian</string>
+    <string name="accessibility_service_description">Teen Content Guardian monitors displayed content for inappropriate material and provides real-time safety alerts for minors.</string>
+</resources>
