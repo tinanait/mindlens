@@ -1,0 +1,16 @@
+node_modules/
+*.log
+.env
+.env.*
+coverage/
+dist/
+.DS_Store
+
+# React Native / Android
+android/.gradle/
+android/build/
+android/app/build/
+
+# Sisyphus orchestration
+.sisyphus/
+.claude/
