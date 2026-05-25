@@ -7,6 +7,7 @@ AI-powered content safety monitor for minors. 基于 AI 的青少年内容安全
 ```
 little-red-book/
 ├── packages/
+│   ├── website/       # MindLens Web 站点 (Next.js)
 │   ├── mobile/        # React Native 移动端应用
 │   ├── backend/       # Express + TypeScript 后端服务
 │   └── shared/        # 共享类型和工具
