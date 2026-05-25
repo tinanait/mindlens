@@ -1,0 +1,44 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@config "../../tailwind.config.ts";
+
+@layer base {
+  :root {
+    /* MindLens 心镜 主题色 */
+    --primary: 220 90% 56%;          /* 心镜蓝 */
+    --primary-foreground: 0 0% 100%;
+    --accent: 340 70% 75%;           /* 温柔粉 */
+    --accent-foreground: 0 0% 15%;
+    --quote: 45 95% 60%;             /* 暖金 */
+    --danger: 20 90% 55%;            /* 危险橙 */
+    --background: 0 0% 100%;
+    --foreground: 220 15% 15%;
+    --muted: 220 10% 96%;
+    --muted-foreground: 220 10% 45%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 15%;
+    --border: 220 10% 90%;
+    --input: 220 10% 90%;
+    --ring: 220 90% 56%;
+    --radius: 0.75rem;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 15%;
+    --secondary: 220 10% 96%;
+    --secondary-foreground: 220 15% 15%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+  }
+
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
